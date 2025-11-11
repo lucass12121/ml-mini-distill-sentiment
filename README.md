@@ -1,10 +1,10 @@
 #  Lightweight Sentiment Analysis via Knowledge Distillation
 
 This is my mini machine learning project — I trained a big BERT sentiment classifier first,  
-then distilled it into a **tiny BiLSTM student model** that runs super fast 🚀  
+then distilled it into a **tiny BiLSTM student model** that runs super fast 
 
 I also tried **quantization (int8)** and **ONNX export** to make the model even smaller,  
-then benchmarked accuracy, latency, and model size — plus a simple Streamlit demo for fun 🎛️
+then benchmarked accuracy, latency, and model size — plus a simple Streamlit demo for fun 
 
 ---
 
@@ -88,7 +88,7 @@ ml-mini-distill-sentiment/
 
 ##  Notes
 - Default dataset: **SST-2** (binary sentiment: positive/negative)  
-- GPU optional — works perfectly fine on CPU 💻  
+- GPU optional — works perfectly fine on CPU   
 - Each script in `src/` is modular and easy to extend  
 - You can plug in your own dataset by editing `src/data.py`
 
